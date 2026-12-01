@@ -1,0 +1,19 @@
+name: Tester feedback
+description: Share feedback on your experience
+title: "[Feedback]: "
+body:
+  - type: textarea
+    id: experience
+    attributes:
+      label: What worked well and what did not?
+    validations:
+      required: true
+  - type: textarea
+    id: improvement
+    attributes:
+      label: What would improve your experience?
+  - type: textarea
+    id: usage
+    attributes:
+      label: Which features did you actually use?
+      description: Do not include private roleplay conversations or personal information.
